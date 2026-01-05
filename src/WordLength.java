@@ -25,13 +25,24 @@ public class WordLength {
             }
         }
     }
-    public static void testCountWords(FileResource resource, int[] counts) {
+    public static void testCountWordsLength() {
         //This method will use to test the countWordLength.
-
+        FileResource resource = new FileResource();
+        int[] counts = new int[31];
+        countWordLength(resource, counts);
+        int Max = indexMax(counts);
+        System.out.println("The most common word Length in this file is " + Max);
+    }
+    public static int indexMax(int[] value){
+        int max = 0;
+        for (int i = 0; i < value.length; i++) {
+            if (value[i] > max) {
+                max = value[i];
+            }
+        }
+        return max;
     }
     public static void main(String[] args) {
-        FileResource resource = new FileResource();
-        int[] counts = new int[30];
-        countWordLength(resource, counts);
+        testCountWordsLength();
     }
 }
