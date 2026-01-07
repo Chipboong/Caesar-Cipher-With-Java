@@ -31,7 +31,7 @@ public class WordLength {
         int[] counts = new int[31];
         countWordLength(resource, counts);
         int Max = indexMax(counts);
-        System.out.println("The most common word Length in this file is " + Max);
+        System.out.println("The length of the most common words in this file is " + Max);
     }
     public static int indexMax(int[] value){
         int max = 0;
@@ -41,8 +41,5 @@ public class WordLength {
             }
         }
         return max;
-    }
-    public static void main(String[] args) {
-        testCountWordsLength();
     }
 }

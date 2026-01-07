@@ -1,3 +1,5 @@
+import edu.duke.FileResource;
+
 public class CaesarBreaker {
     public int maxIndex(int[] vals){
         int maxDex = 0;
@@ -113,13 +115,5 @@ public class CaesarBreaker {
         for (String i : decryptedMessage) {
             System.out.println(i);
         }
-    }
-//    public void testDecrypt(String encrypted) {
-//        CaesarBreaker cb = new CaesarBreaker();
-//        System.out.print(cb.decrypt(encrypted));
-//    }
-    public static void main(String[] args) {
-        CaesarBreaker cb = new CaesarBreaker();
-        cb.decryptTwoKeys("Gwpv c vbuq pvokki yfve iqqu qc bgbgbgbgbgbgbgbgbu");
     }
 }

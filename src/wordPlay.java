@@ -31,8 +31,6 @@ public class wordPlay {
         return sb.toString();
     }
     public static void main(String[] args) {
-       // System.out.print(isVowel('A'));
-       //System.out.println(replaceVowel("Hello World", '@'));
-        System.out.println(emphasize("Mary Bella Abracadabra", 'a'));
+
     }
 }

@@ -79,12 +79,6 @@ public class CaesarCipher {
         }
         return encrypted.toString();
     }
-
-    public static void main(String[] args) {
-            System.out.println(encrypt("aaaaa", 23));
-
-        //System.out.println(encryptWithTwoKeys("At noon be in the conference room with your hat on for a surprise party. YELL LOUD!", 8, 21));
-    }
 }
 
 
